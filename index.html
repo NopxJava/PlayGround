@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Steal A Brainrot 3D</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="ui">
+    <div class="topbar">
+      <div class="brand"><span>🧠</span><b>BRAINROT</b></div>
+      <div class="money"><span class="coin">$</span><strong id="cash">0</strong><small id="perSec">+0/s</small></div>
+      <button id="soundBtn" class="icon-btn" aria-label="Toggle sound">🔊</button>
+    </div>
+
+    <div id="mission" class="mission">
+      <b>MISSION</b>
+      <span id="missionText">Buy a Brainrot</span>
+      <div class="progress"><i id="progress"></i></div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <div class="shop" id="shop">
+      <div class="shop-head"><b>🛒 BRAINROT SHOP</b><button id="closeShop">×</button></div>
+      <div id="shopList" class="shop-list"></div>
+    </div>
+
+    <button id="shopBtn" class="shop-btn"><span>🛒</span><b>SHOP</b></button>
+
+    <div id="actionHint" class="action-hint">Walk near a Brainrot</div>
+    <button id="stealBtn" class="steal-btn">STEAL</button>
+
+    <div class="joystick" id="joystick"><i id="stick"></i></div>
+  </div>
+
+  <div id="rotate"><div>↻</div><b>Rotate your device</b></div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
