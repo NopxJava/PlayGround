@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101626">
+  <title>No.jar Studios — Rouba Brainrots!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-shell">
+    <canvas id="game" aria-label="Jogo 3D de roubar brainrots"></canvas>
+    <header class="brand-card">
+      <div class="studio-mark"><span class="mark-orbit">✦</span><span>No.jar <b>Studios</b></span></div>
+      <div class="hero-row"><div class="mara-avatar" aria-hidden="true"><span class="mara-fin">⌁</span><span class="mara-face">◕‿◕</span><i></i></div><div><div class="hero-kicker">SUA GUARDIÃ</div><div class="hero-name">Mara d'água</div><div class="hero-status"><span></span> pronta pra missão</div></div></div>
+    </header>
+    <div class="top-stats"><div class="stat-pill"><span class="stat-icon">🧠</span><div><small>ROUBADOS</small><strong id="score">0</strong></div></div><div class="stat-pill cash"><span class="stat-icon">🪙</span><div><small>MOEDAS</small><strong id="coins">0</strong></div></div></div>
+    <section class="mission-card"><div class="mission-icon">🎯</div><div><small>MISSÃO</small><strong id="mission">Invada a base rival!</strong><span id="objective">Pegue um brainrot e traga pra sua base</span></div></section>
+    <div class="toast" id="toast" aria-live="polite"></div>
+    <div class="interaction" id="interaction"><span class="keycap">E</span><span id="interactionText">Pegar brainrot</span></div>
+    <div class="carry-badge" id="carryBadge">🧠 <span id="carryName">Carregando!</span></div>
+    <div class="controls-hint"><span class="desktop-controls">WASD / ↑↓←→ <i>mover</i> &nbsp; E <i>pegar</i></span><span class="mobile-controls">Use o direcional e toque em PEGAR</span></div>
+    <div class="touch-controls" aria-label="Controles do jogo"><div class="dpad"><button data-dir="up" aria-label="Cima">▲</button><div><button data-dir="left" aria-label="Esquerda">◀</button><button data-dir="down" aria-label="Baixo">▼</button><button data-dir="right" aria-label="Direita">▶</button></div></div><button class="action-button" id="touchAction">PEGAR <span>↗</span></button></div>
+    <div class="start-screen" id="startScreen"><div class="start-card"><div class="start-logo">🧠</div><div class="start-kicker">AVENTURA 3D • NO.JAR STUDIOS</div><h1>Rouba<br><em>Brainrots!</em></h1><p>Corra até a base rival, pegue um brainrot e volte sem ser pego!</p><div class="start-tip"><span>⌨️</span><span><b>WASD</b> para andar · <b>E</b> para pegar</span></div><button id="playButton">JOGAR AGORA <span>→</span></button><div class="start-credit">Sua guardiã <b>Mara d'água</b> está pronta</div></div></div>
+    <div class="win-screen" id="winScreen"><div class="win-card"><div>🏆</div><small>MISSÃO COMPLETA</small><h2>Você mandou bem!</h2><p id="winCopy">Brainrot resgatado com sucesso!</p><button id="againButton">JOGAR DE NOVO ↻</button></div></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
